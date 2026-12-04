@@ -1,0 +1,15 @@
+{
+  "name": "plumcot",
+  "owner": {
+    "name": "PlumcotAI",
+    "url": "https://plumcot.ai"
+  },
+  "description": "PlumcotAI plugins for Claude.",
+  "plugins": [
+    {
+      "name": "plumcot",
+      "source": "./plumcot",
+      "description": "Your PlumcotAI projects and memory in Claude: projects, Agent reviews and what your company knows, with sources."
+    }
+  ]
+}

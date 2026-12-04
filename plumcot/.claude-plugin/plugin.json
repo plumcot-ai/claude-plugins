@@ -1,0 +1,20 @@
+{
+  "name": "plumcot",
+  "displayName": "PlumcotAI",
+  "version": "0.2.0",
+  "description": "Your PlumcotAI projects and memory in Claude: see projects and what their Agents found, review and approve their work, start Agents, and ask what your company knows, with sources.",
+  "author": {
+    "name": "PlumcotAI",
+    "url": "https://plumcot.ai"
+  },
+  "homepage": "https://plumcot.ai",
+  "license": "MIT",
+  "keywords": [
+    "construction",
+    "estimating",
+    "bids",
+    "projects",
+    "memory"
+  ],
+  "privacyPolicyUrl": "https://plumcot.ai/privacy"
+}
