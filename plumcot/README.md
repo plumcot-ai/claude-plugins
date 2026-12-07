@@ -33,4 +33,4 @@ PlumcotAI only when you pick them with Upload files in the panel. The plugin nev
 chats or the files you share with Claude. PlumcotAI applies your account's access: you see and change only what you
 may in PlumcotAI, and your organization's administrators can turn AI apps off or end any connection.
 
-Privacy policy: https://plumcot.ai/privacy. Support: agent@plumcot.ai.
+Privacy policy: https://plumcot.ai/privacy. Support: alicia@plumcot.ai.

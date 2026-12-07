@@ -16,6 +16,6 @@ Agent's review, start Agents, approve or reject their work) and to ask what your
 
 You sign in with your PlumcotAI account. PlumcotAI shows what Claude may do and asks before connecting.
 
-Privacy policy: https://plumcot.ai/privacy. Support: agent@plumcot.ai.
+Privacy policy: https://plumcot.ai/privacy. Support: alicia@plumcot.ai.
 
 License: MIT, copyright SNY AI, Inc. The PlumcotAI name and logo are not licensed.
